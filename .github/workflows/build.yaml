@@ -52,7 +52,7 @@ jobs:
           version: ${{ matrix.python-version }}
 
       - name: Setup C++
-        uses: actions-ext/cpp/setup@af7848575f1ffbc73c596660554886c97580b4ad
+        uses: actions-ext/cpp/setup@7b504cd00848b5735111e26a6767f079efa42b24
         with:
           cache: 'false'
           clang_format: 'false'
@@ -121,7 +121,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Python
-        uses: actions-ext/python/setup@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
+        uses: actions-ext/python/setup@bf990e4d74d241214e633019febd122150d7d679
         with:
           version: "3.14"
 
